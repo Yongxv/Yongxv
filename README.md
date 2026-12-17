@@ -35,7 +35,3 @@ AI 应用开发方向，关注 Agent 与工作流编排、AI 全栈落地，习�
 
 - 大模型应用：文档翻译场景的 Prompt 设计、术语约束、输出解析与异常兜底。
 - 扫描件走本地 OCR；欢迎交流 Python 自动化、Agent 工作流与 AI 应用落地相关问题。
-
-## 📊 GitHub Stats
-
-![Yongxv's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yongxv&show_icons=true&theme=light&hide_border=true&hide=contribs)
