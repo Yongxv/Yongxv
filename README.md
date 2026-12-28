@@ -1,6 +1,6 @@
 # Hi 👋, I'm Yongxv
 
-AI 应用开发方向，关注 Agent 与工作流编排、AI 全栈落地，习惯用 Vibe Coding 把重复性流程做可复用的小工具，或者开发一些提效 Agent。
+AI 应用开发方向，关注 Agent 与工作流编排、AI 全栈落地，习惯用 Vibe Coding 开发一些提效智能小工具。
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
