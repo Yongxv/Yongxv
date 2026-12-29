@@ -1,37 +1,33 @@
-# Hi 👋, I'm Yongxv
+### 你好，我是吕永旭 👋
 
-AI 应用开发方向，关注 Agent 与工作流编排、AI 全栈落地，习惯用 Vibe Coding 开发一些提效智能小工具。
+制造业项目管理岗，在项目部综合室做项目节点跟踪与部门数字化。日常写代码是为了把「重复的事情自动化」——报表汇总、系统入口、待办提醒、汇报材料。
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![Starlette](https://img.shields.io/badge/Starlette-0D7EFF)
-![Feishu OpenAPI](https://img.shields.io/badge/Feishu%20OpenAPI-3370FF)
+---
 
-## 🔧 技术栈
+**在做的事**
 
-- 语言：Python
-- AI 应用：Prompt 设计、输出解析与容错兜底
-- Web：Streamlit、Starlette / Uvicorn
-- 文档处理：python-docx、python-pptx、openpyxl、PyMuPDF、lxml
-- 自动化：Selenium、线程池并发、标准库 HTTP 客户端
-- 存储：SQLite、YAML 配置
-- 工程化：Docker / docker-compose、unittest
-- 集成：飞书 OpenAPI（OAuth 2.0、多维表格）
+- 企业内网工具：多系统统一入口、待办聚合、内嵌 AI 助手（Python / FastAPI / Vue3）
+- 数据与流程自动化：Excel / 飞书文档 / 定时任务 / 指标看板
+- 项目管理：项目节点跟踪、评审组织与结论归档
 
-## 📦 公开仓库
+**技术栈**
 
-- [doc-translator](https://github.com/Yongxv/doc-translator)
-  外文文档批量翻译 Web 工具：Word / PPT / Excel / PDF 版式保留翻译、术语库注入、并发批量翻译与多级兜底，Docker 部署，含飞书登录与多维表同步。
-- [bi-report-export](https://github.com/Yongxv/bi-report-export)
-  BI 报表自动导出与飞书提醒工具：Selenium 定时批量导出报表，通过飞书 Webhook 推送结果。
+`Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `Redis` · `APScheduler` · `Vue3` · `Vite` · `TypeScript` · `Element Plus` · `Nginx` · `Docker Compose`
 
-> 以上仓库均为脱敏后的技术交流版本，不含内部地址、凭证与业务数据。
+**代表项目**
 
-## 📝 说明
+| 项目 | 说明 |
+|---|---|
+| [sso-portal](https://github.com/Yongxv/sso-portal) | 企业统一门户 · 一次登录直达多套业务系统，含待办聚合与 AI 助手；适配器插件化接入，Docker 一键部署 |
 
-- 大模型应用：文档翻译场景的 Prompt 设计、术语约束、输出解析与异常兜底。
-- 扫描件走本地 OCR；欢迎交流 Python 自动化、Agent 工作流与 AI 应用落地相关问题。
+项目要点：门户统一入口收敛「多系统、多账号、多入口」的切换成本；系统接入做成配置驱动的适配层，新增系统只改一行配置；AI 助手只挂受控工具（查待办 / 列系统 / 打开系统），写操作一律走接口鉴权。
+
+**正在学**
+
+后端工程化（认证、审计、部署运维）、前端组件化、以及把大模型能力落到具体业务流程里。
+
+**联系**
+
+- GitHub Issues 或者在这个仓库提 PR 都可以找到我
+
+<!-- 想改简介的话，编辑这个 README 即可；头像与昵称在 GitHub Settings → Profile 里改 -->
