@@ -20,7 +20,7 @@
 ## 🔧 技术栈
 
 - 语言：Python、TypeScript
-- AI 应用：Prompt 设计、输出解析与容错兜底、工具调用（Agent 循环）
+- AI 应用：Prompt 设计、输出解析与容错兜底、工具调用（Agent 循环）、Skill、MCP、LangChain、LangGraph
 - 后端：FastAPI、SQLAlchemy、JWT 认证、APScheduler
 - 前端：Vue3 + Vite + Element Plus + Pinia
 - Web：Streamlit、Starlette / Uvicorn
