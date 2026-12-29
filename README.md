@@ -1,33 +1,47 @@
-### 你好，我是吕永旭 👋
+# Hi 👋, I'm Yongxv
 
-制造业项目管理岗，在项目部综合室做项目节点跟踪与部门数字化。写代码主要是为了把「重复的事」自动化：报表导出、系统入口、文档翻译、汇报材料。
+AI 应用开发方向，关注 Agent 与工作流编排、AI 全栈落地，习惯用 Vibe Coding 开发一些提效智能小工具。
 
----
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Vue3](https://img.shields.io/badge/Vue3-4FC08D?logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Starlette](https://img.shields.io/badge/Starlette-0D7EFF)
+![Feishu OpenAPI](https://img.shields.io/badge/Feishu%20OpenAPI-3370FF)
 
-**在做的事**
+## 🔧 技术栈
 
-- 企业内网工具：多系统统一入口、待办聚合、内嵌 AI 助手
-- 数据与流程自动化：BI 报表导出、定时提醒、指标看板
-- 项目管理：项目节点跟踪、评审组织与结论归档
+- 语言：Python、TypeScript
+- AI 应用：Prompt 设计、输出解析与容错兜底、工具调用（Agent 循环）
+- 后端：FastAPI、SQLAlchemy、JWT 认证、APScheduler
+- 前端：Vue3 + Vite + Element Plus + Pinia
+- Web：Streamlit、Starlette / Uvicorn
+- 文档处理：python-docx、python-pptx、openpyxl、PyMuPDF、lxml
+- 自动化：Selenium、线程池并发、标准库 HTTP 客户端
+- 存储：PostgreSQL、Redis、SQLite、YAML 配置
+- 工程化：Docker / docker-compose、Nginx、unittest
+- 集成：飞书 OpenAPI（OAuth 2.0、多维表格）
 
-**技术栈**
+## 📦 公开仓库
 
-`Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `Redis` · `APScheduler` · `Vue3` · `Vite` · `TypeScript` · `Element Plus` · `Streamlit` · `Selenium` · `Nginx` · `Docker Compose`
+- [sso-portal](https://github.com/Yongxv/sso-portal)
+  企业统一门户：一次登录直达多套业务系统，含待办聚合与内嵌 AI 助手；系统接入做成配置驱动的适配层（官方免登 / token 跳转 / 表单代填 / 客户端说明卡），FastAPI + Vue3 + PostgreSQL + Redis，Docker Compose 四容器一键部署，全量操作审计。
+- [doc-translator](https://github.com/Yongxv/doc-translator)
+  外文文档批量翻译 Web 工具：Word / PPT / Excel / PDF 版式保留翻译、术语库注入、并发批量翻译与多级兜底，Docker 部署，含飞书登录与多维表同步。
+- [bi-report-export](https://github.com/Yongxv/bi-report-export)
+  BI 报表自动导出与飞书提醒工具：Selenium 定时批量导出报表，通过飞书 Webhook 推送结果。
 
-**项目**
+> 以上仓库均为脱敏后的技术交流版本，不含内部地址、凭证与业务数据。
 
-| 项目 | 说明 |
-|---|---|
-| [sso-portal](https://github.com/Yongxv/sso-portal) | 企业统一门户：一次登录直达多套业务系统，含待办聚合与内嵌 AI 助手。系统接入做成配置驱动的适配层，新增系统只改一行配置；Docker Compose 四容器一键部署 |
-| [bi-report-export](https://github.com/Yongxv/bi-report-export) | BI 报表自动导出与飞书提醒：定时抓取报表、生成文件、推送到飞书群 |
-| [doc-translator](https://github.com/Yongxv/doc-translator) | 外文文档批量翻译 Web 工具：Streamlit 界面 + 本地大模型（OpenAI 兼容接口），Docker 部署 |
+## 📝 说明
 
-**设计取向**
-
-工具要能被非技术同事直接使用：入口要少、步骤要短、失败要能看懂。所以我更愿意花时间在配置化、错误提示和审计上，而不是堆功能。
-
-**联系**
-
-有事直接在对应仓库提 Issue 就行。
-
-<!-- 头像、昵称、简介在 GitHub Settings → Profile 里改；这个 README 直接编辑提交即可生效 -->
+- 大模型应用：文档翻译场景的 Prompt 设计、术语约束、输出解析与异常兜底；门户助手场景的受控工具调用（只查与跳转，写操作走接口鉴权）。
+- 扫描件走本地 OCR；欢迎交流 Python 自动化、Agent 工作流与 AI 应用落地相关问题。
