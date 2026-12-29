@@ -15,7 +15,6 @@
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![Starlette](https://img.shields.io/badge/Starlette-0D7EFF)
-![Feishu OpenAPI](https://img.shields.io/badge/Feishu%20OpenAPI-3370FF)
 ![Skill](https://img.shields.io/badge/Skill-8B5CF6)
 ![MCP](https://img.shields.io/badge/MCP-0EA5E9)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C)
